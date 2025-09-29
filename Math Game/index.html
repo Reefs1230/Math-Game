@@ -17,8 +17,19 @@
           <h3 id="time-left">10</h3>
           <p>second left</p>
           <h1 id="equation"></h1>
+          <div class="form-group">
+            <label for="operation-select">Operation</label>
+            <select id="operation-select" class="form-control">
+              <option value="add">Addition (+)</option>
+              <option value="sub">Subtraction (-)</option>
+              <option value="mul">Multiplication (×)</option>
+              <option value="div">Division (÷)</option>
+              <option value="mixed">Mixed</option>
+            </select>
+          </div>
           <input id="user-input" type="number" />
           <h4>Score: <span id="score"></span></h4>
+          <h4>High Score: <span id="high-score">0</span></h4>
         </div>
       </div>
     </div>
